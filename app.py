@@ -98,4 +98,5 @@ def api_run_exercise():
         return jsonify({'error': f"Ocorreu um erro ao executar o exercício: {str(e)}"}), 500
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    port = int(os.environ.get('PORT', 5000))
+    app.run(debug=False, host='0.0.0.0', port=port)
