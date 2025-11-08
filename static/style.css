@@ -1,0 +1,51 @@
+/* Custom styles for a pleasant look */
+body {
+    background-color: #e0f7fa; /* Light blue background */
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: #007bff; /* Primary blue for headers */
+    color: white;
+    font-weight: bold;
+}
+
+.list-group-item {
+    border-color: #b3e5fc; /* Lighter blue border for list items */
+}
+
+.exercise-link {
+    color: #0056b3; /* Darker blue for links */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.exercise-link:hover {
+    color: #003f7f; /* Even darker blue on hover */
+    text-decoration: underline;
+}
+
+#exercise-output {
+    background-color: #f0f8ff; /* Very light blue for output area */
+    border-color: #a7d9f8;
+    min-height: 100px; /* Ensure it's visible even if empty */
+}
+
+.btn-primary {
+    background-color: #28a745; /* Green for primary button */
+    border-color: #28a745;
+}
+
+.btn-primary:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+.text-danger {
+    color: #dc3545 !important; /* Red for error messages */
+}
